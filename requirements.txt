@@ -1,0 +1,5 @@
+click>=8.1.7
+questionary>=2.0.1
+rich>=13.7.0
+pydantic>=2.6.0
+anthropic>=0.25.0
